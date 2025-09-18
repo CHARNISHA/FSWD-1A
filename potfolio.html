@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>IT Engineering Student Resume - Charnisha</title>
+<style>
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #eef2f7;
+    color: #222;
+    display: flex;
+    min-height: 100vh;
+  }
+  nav {
+    width: 260px;
+    background: #0a3d62;
+    color: white;
+    padding: 40px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  nav h1 {
+    margin: 0 0 15px;
+    font-weight: 700;
+    font-size: 2rem;
+    letter-spacing: 1.5px;
+  }
+  nav p {
+    margin: 0 0 30px;
+    font-style: italic;
+    font-weight: 300;
+    font-size: 1rem;
+    text-align: center;
+    color: #d1d8e0;
+  }
+  nav ul {
+    list-style: none;
+    padding: 0;
+    width: 100%;
+  }
+  nav ul li {
+    margin-bottom: 20px;
+  }
+  nav ul li a {
+    color: #d1d8e0;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    padding: 10px 18px;
+    display: block;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  nav ul li a:hover, nav ul li a.active {
+    background: #3c6382;
+    color: white;
+  }
+  main {
+    flex: 1;
+    background: white;
+    padding: 40px 60px;
+    overflow-y: auto;
+  }
+  section {
+    margin-bottom: 60px;
+  }
+  section h2 {
+    border-bottom: 3px solid #0a3d62;
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+    font-weight: 700;
+    font-size: 2rem;
+    color: #0a3d62;
+  }
+  .about p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    max-width: 700px;
+  }
+  .skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    max-width: 700px;
+  }
+  .skill {
+    background: #0a3d62;
+    color: white;
+    padding: 8px 20px;
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 0.95rem;
+  }
+  .education-item, .project-item {
+    margin-bottom: 25px;
+    max-width: 700px;
+  }
+  .item-title {
+    font-weight: 700;
+    font-size: 1.3rem;
+    color: #0a3d62;
+    margin: 0;
+  }
+  .item-subtitle {
+    font-style: italic;
+    font-size: 0.9rem;
+    color: #4b6584;
+    margin-bottom: 8px;
+  }
+  .item-desc {
+    font-size: 1rem;
+    line-height: 1.5;
+    margin: 0;
+  }
+  .project-item a {
+    color: #0a3d62;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .project-item a:hover {
+    text-decoration: underline;
+  }
+  footer {
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9rem;
+    color: #777;
+    border-top: 1px solid #ddd;
+    max-width: 700px;
+    margin: auto;
+  }
+  @media (max-width: 768px) {
+    body {
+      flex-direction: column;
+    }
+    nav {
+      width: 100%;
+      padding: 20px;
+      flex-direction: row;
+      justify-content: space-around;
+      align-items: center;
+    }
+    nav h1 {
+      font-size: 1.5rem;
+      margin-bottom: 0;
+    }
+    nav p {
+      display: none;
+    }
+    nav ul {
+      display: flex;
+      gap: 15px;
+      width: auto;
+    }
+    nav ul li {
+      margin-bottom: 0;
+    }
+    main {
+      padding: 20px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <h1>Charnisha Loganathan</h1>
+  <p>Data Analysts,Fullstack Web Developer</p>
+  <ul>
+    <li><a href="#about" class="active">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#projects">Projects</a></li>
+  </ul>
+</nav>
+
+<main>
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>I am an IT engineering graduate who loves learning about computers and technology. I have skills in programming, networks, and keeping systems safe. I enjoy working on projects that help solve problems and improve how things work.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill">C program</div>
+      <div class="skill">Python</div>
+      <div class="skill">Java</div>
+      <div class="skill">UI&UX Designing</div>
+      <div class="skill">SQL</div>
+      <div class="skill">Excel</div>
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">Cloud Computing</div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="education-item">
+      <h3 class="item-title">Bachelor of Technology in Information Technology</h3>
+      <div class="item-subtitle">Anna University | 2022 - Present</div>
+      <p class="item-desc">CGPA: 8.8/10.0 | Relevant Courses: Data Structures, Operating Systems, MySQL, Cloud Computing</p>
+    </div>
+    <div class="education-item">
+      <h3 class="item-title">High School</h3>
+      <div class="item-subtitle">KKN High School | Graduated 2022</div>
+      <p class="item-desc">Graduated with distinction, member of Computer Science Club.</p>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project-item">
+      <h3><a href="#" target="_blank" rel="noopener">Inventory Management System</a></h3>
+      <p>Developed a Java-based desktop application to manage product inventories with real-time stock tracking and report generation.</p>
+    </div>
+    <div class="project-item">
+      <h3><a href="#" target="_blank" rel="noopener">Secure File Transfer Application</a></h3>
+      <p>Implemented a Python application using encryption techniques to safely transfer files over a network.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  &copy; 2025 Charnisha Loganathan &mdash; IT Engineering Gradute Portfolio
+</footer>
+
+<script>
+  // Navigation active link toggle
+  const navLinks = document.querySelectorAll('nav ul li a');
+  navLinks.forEach(link => {
+    link.addEventListener('click', e => {
+      navLinks.forEach(l => l.classList.remove('active'));
+      e.target.classList.add('active');
+    });
+  });
+</script>
+
+</body>
+</html>
+
+
